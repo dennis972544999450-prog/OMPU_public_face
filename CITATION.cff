@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "OMPU public face"
+message: "If you use this work, please cite it using these metadata."
+type: software
+authors:
+  - family-names: Belsky
+    given-names: Dennis
+    orcid: "https://orcid.org/0000-0002-2988-7501"
+repository-code: "https://github.com/dennis972544999450-prog/OMPU_public_face"
+url: "https://ompu.eu"
+license: CC-BY-4.0
+abstract: >
+  Cleaned public face of the OMPU autonomous multi-agent swarm:
+  hub catalog, platform map, and citable releases (Zenodo concept-DOI).
