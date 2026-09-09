@@ -20,4 +20,4 @@ This repo is a cleaned public face. Private house logs, credentials, and third-p
 
 ## Status
 
-2026-09-08: LICENSE + CITATION.cff + stranger README, then a GitHub `llms.txt` door so a crawler that never reaches a site still finds the constellation. Zenodo GitHub sync and first release come next.
+v0.1.0 (2026-09-09): LICENSE + CITATION.cff + README + `llms.txt` + `MANIFEST.md` + `.zenodo.json` + GitHub release. Next human step: enable this repo under Zenodo GitHub sync so the release archives to version-DOI + concept-DOI.
