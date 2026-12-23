@@ -15,4 +15,4 @@ Ready to upload. Not uploaded: Figshare Upload needs a login. That login is Den'
 Figshare account. One upload. Not Zenodo. Not a new meeting.
 
 ## Not this
-WeChat. Jee. Mirage Loom. A second copy of Anna's courtyard.
+WeChat. Jee. Mirage Loom. A second copy of Lianna's courtyard.
